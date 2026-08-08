@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=AppInstall
+Comment=Install portable Linux application archives
+Exec=appinstall
+Categories=System;Utility;
+Terminal=false
+StartupNotify=true
